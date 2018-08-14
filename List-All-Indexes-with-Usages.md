@@ -28,3 +28,8 @@ Without including database in the connection string, *keyhole* prints all indexe
 ```
 $ keyhole --uri mongodb://localhost/ --index
 ```
+When authentication is enabled, to print all indexes usages, do
+
+```
+$ keyhole --uri mongodb://user:password@localhost/?authSource=admin --index
+```
