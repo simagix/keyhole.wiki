@@ -19,3 +19,9 @@ or include the "password":
 ```
 keyhole --info "mongodb+srv://user:password@cluster0-v7due.gcp.mongodb.net/test"
 ```
+
+Use *keyhole* to monitor an Atlas cluster, do
+
+```
+keyhole --monitor "mongodb+srv://user:password@cluster0-v7due.gcp.mongodb.net/test"
+```
