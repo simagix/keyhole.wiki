@@ -2,7 +2,7 @@
 
 ## Usage
 ```
-keyhole --loginfo logfile[.gz] [--collscan] [--verbose]
+keyhole --loginfo logfile[.gz] [--collscan] [-v]
 ```
 
 ## Examples
@@ -16,10 +16,10 @@ With `--collscan` flag, *keyhole* only prints those with *COLLSCAN*.
 keyhole --loginfo /var/log/mongodb/mongod.log.2018-06-07T11-08-32.gz --collscan
 ```
 
-With `--verbose` flag, *keyhole* prints indexes associated with each query.
+With `-v` flag, *keyhole* prints indexes associated with each query.
 
 ```
-keyhole --loginfo /var/log/mongodb/mongod.log.2018-06-07T11-08-32.gz --verbose
+keyhole --loginfo /var/log/mongodb/mongod.log.2018-06-07T11-08-32.gz -v
 ```
 
 [Sample outputs](https://github.com/simagix/keyhole/blob/master/LOGINFO.md)
