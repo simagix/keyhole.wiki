@@ -22,4 +22,4 @@ With `-v` flag, *keyhole* prints indexes associated with each query.
 keyhole --loginfo /var/log/mongodb/mongod.log.2018-06-07T11-08-32.gz -v
 ```
 
-[Sample outputs](https://github.com/simagix/keyhole/blob/master/LOGINFO.md)
+[Sample outputs](https://github.com/simagix/keyhole/blob/master/docs/LOGINFO.md)
