@@ -1,7 +1,7 @@
 *Keyhole* can print all indexes and their usages of collections of a database.  This is useful to evaluate redundant and/or unused indexes of a collection.  Below is an example.
 
 ```
-$ keyhole --uri mongodb://localhost/keyhole --index
+$ keyhole --index mongodb://localhost/keyhole
 
 keyhole.cars:
   { color:-1 }                             ops: 0, since: "2018-08-01T15:00:29.927Z"
@@ -13,7 +13,7 @@ keyhole.cars:
 Note that the index `{ _id: 1 }` is ignore.  Include *-v* to print all indexes.
 
 ```
-$ keyhole --uri mongodb://localhost/keyhole --index -v
+$ keyhole --index -v mongodb://localhost/keyhole 
 
 keyhole.cars:
   { _id:1 }                                ops: 0, since: "2018-08-01T15:00:29.927Z"
@@ -26,10 +26,11 @@ keyhole.cars:
 Without including database in the connection string, *keyhole* prints all indexes from **all databases** except admin, config, and local databases.
 
 ```
-$ keyhole --uri mongodb://localhost/ --index
+$ keyhole --index mongodb://localhost/
 ```
+
 When authentication is enabled, to print all indexes usages, do
 
 ```
-$ keyhole --uri mongodb://user:password@localhost/?authSource=admin --index
+$ keyhole --index mongodb://user:password@localhost/?authSource=admin
 ```
