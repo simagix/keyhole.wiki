@@ -8,7 +8,7 @@ Keyhole uses a MongoDB connection string to connect to a cluster.  For a standal
 mongodb://<usern>:<passwd>@<hostname>:<port>/?authSource=<db>
 ```
 
-Once you have a connection string, connect to your cluster with `--uri` and `--info` flag.
+Once you have a connection string, connect to your cluster with `--info` flag.
 
 ```
 keyhole --info mongodb://user:password@localhost:27017/?authSource=admin
@@ -252,7 +252,7 @@ WireTiger cache summary includes
 WiredTiger storage engine uses tickets to control the number of read/write operations simultaneously processed.  When the number of available read or write tickets available reaches zero, new read or write requests are queued until a new read or write ticket is freed up.
 
 ## Load Test
-*Keyhole* can be used as a load testing tool on top of the collecting stats functions.  To load test a standalone server, simply execute it with the `--uri` flag.  Along the way, *keyhole* also collect server status as described in *Monitoring* section and prints summaries at the end of a run.
+*Keyhole* can be used as a load testing tool on top of the collecting stats functions.  To load test a standalone server, simply execute it with the MongoDB connection string.  Along the way, *keyhole* also collect server status as described in *Monitoring* section and prints summaries at the end of a run.
 
 ```
 keyhole --file template.json "mongodb://user:password@localhost:27017/?authSource=admin"
@@ -416,7 +416,7 @@ keyhole.cars:
 Without including database in the connection string, *keyhole* prints all indexes from **all databases** except admin, config, and local databases.
 
 ```
-$ keyhole --uri mongodb://localhost/ --index
+$ keyhole --index mongodb://localhost/
 ```
 
 ## Performance Charts POC
