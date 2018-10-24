@@ -1,5 +1,19 @@
 ## Performance Analytic
-*Keyhole* prints stats along the way during the run and summaries are displayed when *keyhole* exits or interrupted.  The discussion of what these metrics represent is outside the scope of this user's guide.  But experienced users should be able identify the performance bottlenecks from these summaries.
+Beginning MongoDB 3.2, `mongod` servers write collected stats to files under *diagnostic.data* directory.  *Keyhole* can read these files and print summaries by using commands below.
+
+For example, read a file.
+
+```
+keyhole --diag /data/db/diagnostic.data/metrics.2018-10-06T10-20-22Z-00000
+```
+
+or read all files from the *diagnostic.data* directory.
+
+```
+keyhole --diag /data/db/diagnostic.data
+```
+
+In addition, *keyhole* prints stats along the way during the run and summaries are displayed when *keyhole* exits or interrupted.  The discussion of what these metrics represent is outside the scope of this user's guide.  But experienced users should be able identify the performance bottlenecks from these summaries.
 
 ### Analytic Summary
 Analytic summary includes
