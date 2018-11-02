@@ -1,19 +1,25 @@
 ## Performance Analytic
-Beginning MongoDB 3.2, `mongod` servers write collected stats to files under *diagnostic.data* directory.  *Keyhole* can read these files and print summaries by using commands below.
+Beginning MongoDB 3.2, `mongod` servers write collected stats to files under *diagnostic.data* directory.  *Keyhole* can read these files and print summaries.  In addition, *keyhole* can start a web server and display charts.  The usage is
 
-For example, read a file.
+```
+keyhole [--web] --diag <file>|<directory>
+```
+
+For example, to read a file.
 
 ```
 keyhole --diag /data/db/diagnostic.data/metrics.2018-10-06T10-20-22Z-00000
 ```
 
-or read all files from the *diagnostic.data* directory.
+or to read all files from the *diagnostic.data* directory.
 
 ```
 keyhole --diag /data/db/diagnostic.data
 ```
 
-In addition, *keyhole* prints stats along the way during the run and summaries are displayed when *keyhole* exits or interrupted.  The discussion of what these metrics represent is outside the scope of this user's guide.  But experienced users should be able identify the performance bottlenecks from these summaries.
+When `--web` flag is included, *keyhole* starts a web server and charts are available from port 5408.
+
+The discussion of what these metrics represent is outside the scope of this user's guide.  But experienced users should be able identify the performance bottlenecks from these summaries.
 
 ### Analytic Summary
 Analytic summary includes
