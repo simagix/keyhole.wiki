@@ -1,0 +1,35 @@
+# Grafana Integration
+*Keyhole* can feed time series data into Grafana as a [Simple JSON Datasource](https://github.com/grafana/simple-json-datasource#annotation-api).  Use *http://&lt;hostname&gt;:5408/grafana* as the HTTP URL.  Available time series data points are
+
+- mem_resident - resident memory used
+- mem_virtual - virtual memory used
+- mem_page_faults - page faults
+- conns_available - Connections available
+- conns_current - current connections opened
+- conns_created_per_minute - connections created per minute
+- ops_query - number of queries
+- ops_insert - number of insertions
+- ops_update - number of updates
+- ops_delete - number of deletions
+- ops_getmore - number of *getmore* command
+- ops_command - number of commands
+- q_active_read - number of active reads
+- q_active_write - number of active writes
+- q_queued_read - number of reads queued
+- q_queued_write - number of writes queued
+- latency_read - average read latency in milliseconds
+- latency_write - average write latency in milliseconds
+- latency_command - average command latency in milliseconds
+- scan_keys - number of index keys scanned
+- scan_objects - number of documents scanned
+- scan_sort - number of documents loaded into memory to sort
+- wt_cache_max - wiredTiger max cache bytes configured in GB
+- wt_cache_used - wiredTiger cache used in GB
+- wt_cache_dirty - wiredTiger cache modified in GB
+- wt_modified_evicted - modified pages evicted from wiredTiger cache
+- wt_unmodified_evicted - unmodified pages evicted from wiredTiger cache
+- wt_read_in_cache - pages read into wiredTiger cache
+- wt_written_from_cache - pages written written from wiredTiger cache
+- ticket_avail_read - available wiredTiger read tickets
+- ticket_avail_write - available wiredTiger write tickets
+- repl_* - replication lags in seconds
