@@ -45,7 +45,7 @@ Available time series data points are
 - wt_written_from_cache - pages written written from wiredTiger cache
 - ticket_avail_read - available wiredTiger read tickets
 - ticket_avail_write - available wiredTiger write tickets
-- repl_* - replication lags in seconds
+- replication_lags - replication lags in seconds
 - cpu_idle - CPU idle %
 - cpu_iowait - CPU I/O wait %
 - cpu_nice - CPU nice process %
@@ -53,3 +53,4 @@ Available time series data points are
 - cpu_steal - CPU steal %
 - cpu_system - CPU system %
 - cpu_user - CPU user %
+- disks_utils - disks utilizations (%)
