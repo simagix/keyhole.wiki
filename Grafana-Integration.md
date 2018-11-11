@@ -46,3 +46,10 @@ Available time series data points are
 - ticket_avail_read - available wiredTiger read tickets
 - ticket_avail_write - available wiredTiger write tickets
 - repl_* - replication lags in seconds
+- cpu_idle - CPU idle %
+- cpu_iowait - CPU I/O wait %
+- cpu_nice - CPU nice process %
+- cpu_softirq - CPU soft interrupt %
+- cpu_steal - CPU steal %
+- cpu_system - CPU system %
+- cpu_user - CPU user %
