@@ -2,13 +2,19 @@
 Beginning MongoDB 3.2, `mongod` servers write collected stats to files under *diagnostic.data* directory.  *Keyhole* can read these files and print summaries.  In addition, *keyhole* can start a web server and display charts.  The usage is
 
 ```
-keyhole [--web] --diag <file>|<directory>
+keyhole [--web] --diag <directory>|<file> ...
 ```
 
 For example, to read a file.
 
 ```
 keyhole --diag /data/db/diagnostic.data/metrics.2018-10-06T10-20-22Z-00000
+```
+
+or to read multiple files.
+
+```
+keyhole --diag metrics.2018-10-06T10-20-22Z-00000 metrics.2018-10-07T12-20-22Z-00000 
 ```
 
 or to read all files from the *diagnostic.data* directory.
