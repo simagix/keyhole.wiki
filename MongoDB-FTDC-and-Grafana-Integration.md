@@ -11,6 +11,12 @@ keyhole --web --diag /data/db/diagnostic.data
 ``` 
 - Modify from and to date/time in Grafana
 
+## Reinit Data Points
+
+```
+curl -XPOST http://localhost:5408/grafana/dir -d '{"dir": "/new/diagnostic.data"}'
+```
+
 ## Time Series Data Points
 Available time series data points are
 
