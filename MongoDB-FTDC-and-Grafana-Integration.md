@@ -1,4 +1,4 @@
-# Grafana Integration
+# MongoDB FTDC Data and Grafana Integration
 *Keyhole* can feed time series data into Grafana as a [Simple JSON Datasource](https://github.com/grafana/simple-json-datasource#annotation-api).
 
 ## Instructions
