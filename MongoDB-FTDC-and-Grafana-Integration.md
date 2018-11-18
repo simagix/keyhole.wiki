@@ -2,7 +2,7 @@
 *Keyhole* can feed time series data into Grafana as a [Simple JSON Datasource](https://github.com/grafana/simple-json-datasource#annotation-api).
 
 ## Instructions
-- Import [Keyhole Analytic Dashboard](https://github.com/simagix/keyhole/blob/master/grafana/keyhole_analytics.json) template.
+- Import [Keyhole Analytic Dashboard](https://github.com/simagix/keyhole/blob/master/grafana/keyhole_analytics_mini.json) template.
 - Configure Simple JSON data store.  Use *http://&lt;hostname&gt;:5408/grafana* as the HTTP URL.
 - Use keyhole to read from `diagnostic.data`, for example
 
@@ -16,6 +16,9 @@ keyhole --web --diag /data/db/diagnostic.data
 ```
 curl -XPOST http://localhost:5408/grafana/dir -d '{"dir": "/new/diagnostic.data"}'
 ```
+
+## Dashboard Snapshot
+![MongoDB FTDC Analytics Snapshot](https://github.com/simagix/keyhole/blob/master/grafana/snapshot.png)
 
 ## Time Series Data Points
 Available time series data points are
