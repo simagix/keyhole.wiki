@@ -64,4 +64,5 @@ Available time series data points are
 - cpu_steal - CPU steal %
 - cpu_system - CPU system %
 - cpu_user - CPU user %
+- disks_iops - disks IOPS
 - disks_utils - disks utilizations (%)
