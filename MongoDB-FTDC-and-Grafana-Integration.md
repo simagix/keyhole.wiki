@@ -13,9 +13,15 @@ keyhole --web --diag /data/db/diagnostic.data
 ``` 
 - Modify from and to date/time in Grafana
 
-## Reinit Data Points
+By default, keyhole reads first doc of each chunk from a diagnostic.data metrics file.  You can define granularity by including `--span` flag.  For example, to have data points for every second, do
 
 ```
+keyhole --web --span 1 --diag /data/db/diagnostic.data
+```
+
+## Reinit Data Points
+
+``` 
 curl -XPOST http://localhost:5408/grafana/dir -d '{"dir": "/new/diagnostic.data"}'
 ```
 
