@@ -1,3 +1,4 @@
+# List All Indexes and Usages
 *Keyhole* can print all indexes and their usages of collections of a database.  This is useful to evaluate redundant and/or unused indexes of a collection.  Below is an example.
 
 ```
