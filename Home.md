@@ -419,18 +419,3 @@ Without including database in the connection string, *keyhole* prints all indexe
 $ keyhole --index mongodb://localhost/
 ```
 
-## Performance Charts POC
-### Read Stats From a File
-Use flags `--file` and `--web` to enable HTTP server on port 5408.
-
-```
-keyhole --file /tmp/keyhole_stats.2018-06-25T075012-replset.gz --web
-```
-
-To view near real time performance charts, used
-
-- Memory, http://localhost:5408/memory
-- Page Faults, http://localhost:5408/page_faults
-- Keys and Documents Scanned (Examined), http://localhost:5408/scanned
-- WiredTiger Cache, http://localhost:5408/wiredtiger_cache
-- WiredTiger Concurrent Transactions (Read/Write Tickets), http://localhost:5408/wiredtiger_tickets
