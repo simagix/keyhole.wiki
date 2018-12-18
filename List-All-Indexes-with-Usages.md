@@ -5,33 +5,18 @@
 $ keyhole --index mongodb://localhost/keyhole
 
 keyhole.cars:
-  { color:-1 }                             ops: 0, since: "2018-08-01T15:00:29.927Z"
-  { color:1 }                              ops: 3, since: "2018-08-01T15:00:29.927Z"
-  { color:1, style:1 }                     ops: 0, since: "2018-08-01T15:00:29.927Z"
-  { style:1 }                              ops: 0, since: "2018-08-01T15:00:29.927Z"
+  { _id: 1 }
+	host: keyhole-shard-00-00-jgtm2.mongodb.net:27017, ops: 0, since: "2018-12-18T19:26:56.775Z"
+x { color: -1 }
+	host: keyhole-shard-00-00-jgtm2.mongodb.net:27017, ops: 0, since: "2018-12-18T19:28:07.97Z"
+x { color: 1 }
+	host: keyhole-shard-00-00-jgtm2.mongodb.net:27017, ops: 0, since: "2018-12-18T19:28:01.335Z"
+x { color: 1, style: -1 }
+	host: keyhole-shard-00-00-jgtm2.mongodb.net:27017, ops: 1, since: "2018-12-18T19:28:26.188Z"
+? { color: 1, style: 1 }
+	host: keyhole-shard-00-00-jgtm2.mongodb.net:27017, ops: 0, since: "2018-12-18T19:28:23.351Z"
+  { filters.k: 1, filters.v: 1 }
+	host: keyhole-shard-00-00-jgtm2.mongodb.net:27017, ops: 1, since: "2018-12-18T19:26:56.78Z"
 ```
 
-Note that the index `{ _id: 1 }` is ignore.  Include *-v* to print all indexes.
-
-```
-$ keyhole --index -v mongodb://localhost/keyhole 
-
-keyhole.cars:
-  { _id:1 }                                ops: 0, since: "2018-08-01T15:00:29.927Z"
-  { color:-1 }                             ops: 0, since: "2018-08-01T15:00:29.927Z"
-  { color:1 }                              ops: 3, since: "2018-08-01T15:00:29.927Z"
-  { color:1, style:1 }                     ops: 0, since: "2018-08-01T15:00:29.927Z"
-  { style:1 }                              ops: 0, since: "2018-08-01T15:00:29.927Z"
-```
-
-Without including database in the connection string, *keyhole* prints all indexes from **all databases** except admin, config, and local databases.
-
-```
-$ keyhole --index mongodb://localhost/
-```
-
-When authentication is enabled, to print all indexes usages, do
-
-```
-$ keyhole --index mongodb://user:password@localhost/?authSource=admin
-```
+Indexes to be reviewed, due to no usage, are in <span style="color:Yellow">yellow</span> with a lead '?'.  Duplicated indexes, which can be removed, are in <span style="color:Red">red</span> with a lead 'x'.
