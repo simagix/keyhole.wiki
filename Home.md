@@ -21,10 +21,10 @@ keyhole --info "mongodb://user:password@host1,host2,host3/?replicaSet=replset&au
 ```
 
 ### TLS/SSL Support
-If inflight encryption is required by your cluster, include `--ssl` and `--sslCAFile` in the command.  For example,
+If inflight encryption is required by your cluster, include `--sslPEMKeyFile` and `--sslCAFile` in the command.  For example,
 
 ```
-keyhole --info --ssl --sslCAFile /etc/ssl/certs/ca.crt \
+keyhole --info --sslCAFile /etc/ssl/certs/ca.pem --sslPEMKeyFile /etc/ssl/certs/client.pem \
    "mongodb://user:password@localhost:27017/?authSource=admin"
 ```
 
