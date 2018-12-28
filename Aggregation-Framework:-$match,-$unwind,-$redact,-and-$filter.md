@@ -92,6 +92,8 @@ But, what if there are multiple matched document in the array and we want to lis
 
 ## Aggregation
 
+See [golang example](https://github.com/simagix/mongo-go-examples/blob/master/examples/aggregate_reduce_test.go).
+
 ### `$match`
 The commands below, `$match` again after `$unwind`, solve the problems `find()` cannot.
 
