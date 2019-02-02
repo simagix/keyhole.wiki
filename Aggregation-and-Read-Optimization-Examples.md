@@ -254,7 +254,12 @@ Use `$reduce` and `$concatArrays`
 ```
 [
     {
-        '$addFields': {
+        '$project': {
+            'name': {
+                '$concat': [
+                    '$firstName', ' ', '$lastName'
+                ]
+            }, 
             'books': {
                 '$map': {
                     'input': '$favoritesKVList', 
@@ -275,11 +280,7 @@ Use `$reduce` and `$concatArrays`
         }
     }, {
         '$project': {
-            'name': {
-                '$concat': [
-                    '$firstName', ' ', '$lastName'
-                ]
-            }, 
+            'name': 1, 
             'books': {
                 '$reduce': {
                     'input': '$books', 
