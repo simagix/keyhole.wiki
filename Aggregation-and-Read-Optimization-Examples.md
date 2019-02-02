@@ -249,71 +249,7 @@ Document:
 
 Use Case: display all favorite books of a person in an array.
 
-```
-db.favorites.aggregate([
-    {
-        "$project": {
-            "name": {
-                "$concat": [
-                    "$firstName", " ", "$lastName"
-                ]
-            },
-            "favoritesKVList": {
-                "$map": {
-                    "input": "$favoritesKVList",
-                    "as": "fa",
-                    "in": {
-                        "$filter": {
-                            "input": "$$fa.categories",
-                            "as": "fa",
-                            "cond": {
-                                "$eq": [
-                                    "$$fa.key", "book"
-                                ]
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    }, {
-        "$unwind": {
-            "path": "$favoritesKVList"
-        }
-    }, {
-        "$unwind": {
-            "path": "$favoritesKVList"
-        }
-    }, {
-        "$project": {
-            "_id": 1,
-            "name": 1,
-            "book": "$favoritesKVList.value"
-        }
-    }, {
-        "$group": {
-            "_id": {
-                "id": "$_id",
-                "name": "$name"
-            },
-            "count": {
-                "$sum": 1
-            },
-            "books": {
-                "$push": "$book"
-            }
-        }
-    }, {
-        "$project": {
-            "_id": 0,
-            "name": "$_id.name",
-            "books": 1
-        }
-    }
-])
-```
-
-Use `$reduce`
+Use `$reduce` and `$concatArrays`
 
 ```
 [
