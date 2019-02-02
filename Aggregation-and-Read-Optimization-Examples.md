@@ -312,3 +312,56 @@ db.favorites.aggregate([
     }
 ])
 ```
+
+Use `$reduce`
+
+```
+[
+    {
+        '$addFields': {
+            'books': {
+                '$map': {
+                    'input': '$favoritesKVList', 
+                    'as': 'fa', 
+                    'in': {
+                        '$filter': {
+                            'input': '$$fa.categories', 
+                            'as': 'fa', 
+                            'cond': {
+                                '$eq': [
+                                    '$$fa.key', 'book'
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }, {
+        '$project': {
+            'name': {
+                '$concat': [
+                    '$firstName', ' ', '$lastName'
+                ]
+            }, 
+            'books': {
+                '$reduce': {
+                    'input': '$books', 
+                    'initialValue': [], 
+                    'in': {
+                        '$concatArrays': [
+                            '$$value', '$$this'
+                        ]
+                    }
+                }
+            }
+        }
+    }, {
+        '$project': {
+            '_id': 0, 
+            'name': 1, 
+            'books': '$books.value'
+        }
+    }
+]
+```
