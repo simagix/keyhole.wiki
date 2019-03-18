@@ -36,6 +36,13 @@ Usage: keyhole --loginfo atlas://{user_name}:{api_key}@{group_id}/{cluster_name}
 ```
 
 ## Analyze Atlas Clusters Logs
+
+```
+Usage: keyhole --loginfo "atlas://{ATLAS_AUTH}@{ATLAS_GROUP}/{CLUSTER_NAME}/yyyy-mm-dd"
+
+    where yyyy-mm-dd is optional and default is up to latest 48 hours from now.
+```
+
 ```
 $ epxort ATLAS_GROUP="5b75e8da0bd66b7ea13217a1"
 $ epxort CLUSTER_NAME="keyhole"
