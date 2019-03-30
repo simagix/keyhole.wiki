@@ -5,9 +5,11 @@ Keyhole with `--info` flag collects cluster and storage information:
 - Replica set
 - Standalone
 
+With `-v`, it collects a lot more info and output to a JSON file.
+
 ## Usages
 ```
-keyhole --info <connection_string>
+keyhole --info [-v] <connection_string>
 ```
 
 **The command also displays total data and indexes sizes to help determine physical memory requirement from indexes and working set data size.**  Here is an example from a MongoDB Atlas cluster.
