@@ -9,6 +9,7 @@
   - [FTDC](https://github.com/simagix/keyhole/wiki/MongoDB-FTDC-and-Grafana-Integration)
 - Performance
   - [Analytics](https://github.com/simagix/keyhole/wiki/Performance-Analytic)
-  - [Aggregation: $match, $unwind, $redact, and $filter](https://github.com/simagix/keyhole/wiki/Aggregation-Framework:-$match,-$unwind,-$redact,-and-$filter)
-  - [Aggregation: Read Optimization](https://github.com/simagix/keyhole/wiki/Aggregation-and-Read-Optimization-Examples)
   - [Performance Comparison](https://github.com/simagix/keyhole/wiki/Use-Case:-Performance-Comparison)
+- Aggregation
+  - [$match, $unwind, $redact, and $filter](https://github.com/simagix/keyhole/wiki/Aggregation-Framework:-$match,-$unwind,-$redact,-and-$filter)
+  - [Read Optimization](https://github.com/simagix/keyhole/wiki/Aggregation-and-Read-Optimization-Examples)
