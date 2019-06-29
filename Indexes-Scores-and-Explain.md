@@ -1,7 +1,7 @@
 # Indexes Scores and Explain
 Use `keyhole` to evaluate a query shape and display:
 
-- Explain results of mongo engine picked Indexes
+- Explain results of indexes selected by mongo engine
 - Indexes scores of all possible applicable indexes
 - Cardinality of all fields of the query shape
 - Index recommendation
@@ -33,6 +33,10 @@ Below is an example with results.  The discussions are divided into different se
 
 ```
 $ export MONGO_URI="mongodb+srv://user:passwd@keyhole-jgtm2.mongodb.net/keyhole"
+$ keyhole --seed --drop --total 101000 $MONGO_URI
+$ mongo $MONGO_URI --eval 'db.cars.createIndex({color: 1})'
+$ mongo $MONGO_URI --eval 'db.cars.createIndex({style: 1})'
+$ mongo $MONGO_URI --eval 'db.cars.createIndex({color: 1, style: 1, year: 1})'
 $ keyhole --explain mongod.log $MONGO_URI
 ```
 
