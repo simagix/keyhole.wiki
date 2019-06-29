@@ -25,6 +25,9 @@ keyhole --web --span 1 --diag /data/db/diagnostic.data
 curl -XPOST http://localhost:5408/grafana/dir -d '{"dir": "/new/diagnostic.data"}'
 ```
 
+## The Docker Way
+*Keyhole* Docker container is also available from Docker Hub.  This greatly reduce the need to configure Grafana.  See [Docker Integration](https://github.com/simagix/keyhole/tree/master/grafana) for details.
+
 ## Dashboard Snapshot
 ![MongoDB FTDC Analytics Snapshot](https://github.com/simagix/keyhole/blob/master/grafana/snapshot.png)
 
