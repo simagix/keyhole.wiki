@@ -26,9 +26,11 @@ curl -XPOST http://localhost:5408/grafana/dir -d '{"dir": "/new/diagnostic.data"
 ```
 
 ## The Docker Way
-*Keyhole* Docker container is also available from Docker Hub.  This greatly reduce the need to configure Grafana.  See [Docker Integration](https://github.com/simagix/keyhole/tree/master/grafana) for details.
+*Keyhole* Docker container is also available from Docker Hub.  This greatly reduce the need to configure Grafana.  See [Docker Integration](https://github.com/simagix/keyhole/tree/master/grafana) for details.  The Dockerfile follows the instructions above to configure Granfana and to build a Docker container image.
 
 ## Dashboard Snapshot
+By default, Granfana uses port 3000, http://localhost:3000.  After entering correct date/time range, you can see results similar to below.  Note that if you use the *docker-compose* template, port 3030 is used.
+
 ![MongoDB FTDC Analytics Snapshot](https://github.com/simagix/keyhole/blob/master/grafana/snapshot.png)
 
 ## Time Series Data Points
