@@ -26,7 +26,16 @@ where an input file can contain a mongo log line or a JSON document.
     "sort": <JSON>
 }
 ```
-where *ns* and *filter* are required.
+
+where *ns* and *filter* are required.  An example:
+
+```
+{
+    "ns": "keyhole.cars",
+    "filter": { "color": "Red", "style": "Truck" },
+    "sort": { "year": 1 }
+}
+```
 
 ## Output examples
 Below is an example with results.  The discussions are divided into different sections.  First of all, execute the commands below to generate outputs.
