@@ -193,3 +193,8 @@ The result is saved as a JSON document.
 ```
 Explain output written to cars.log-explain.json.gz
 ```
+To read the outputs, execute the command without mongo uri:
+
+```
+keyhole --explain cars.log-explain.json.gz
+```
