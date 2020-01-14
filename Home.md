@@ -1,6 +1,9 @@
 # Keyhole User's Guide
 Keyhole is a MongoDB performance analytic tool and comes with many features. It can be overwhelmed when you first use the tool.  This document provides step by step instructions.
 
+Check out the blogs:
+- [Peek at your MongoDB Clusters like a Pro with Keyhole: Part 1](https://www.mongodb.com/blog/post/peek-at-your-mongodb-clusters-like-a-pro-with-keyhole-part-1)
+- [Peek at your MongoDB Clusters like a Pro with Keyhole: Part 2](https://www.mongodb.com/blog/post/peek-at-your-mongodb-clusters-like-a-pro-with-keyhole-part-2)
 ## Getting Started
 Keyhole uses a MongoDB connection string to connect to a cluster.  For a standalone server, you typically have a connection string as follows.
 
