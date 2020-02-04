@@ -62,7 +62,7 @@ Supported query parameters are:
 ### Download All
 
 ```
-matlas --loginfo "${ATLAS_AUTH}@${ATLAS_GROUP}/${ATLAS_CLUSTER}"
+keyhole --loginfo "${ATLAS_AUTH}@${ATLAS_GROUP}/${ATLAS_CLUSTER}"
 ```
 ### Download from a Host with Defined Time
 
