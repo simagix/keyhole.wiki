@@ -2,7 +2,7 @@
 
 ## Usage
 ```
-keyhole --loginfo logfile[.gz] [--collscan] [-v]
+keyhole --loginfo logfile[.gz] [--collscan] [-v] [--regex {regular expression}]
 ```
 
 ## Examples
@@ -21,6 +21,15 @@ With `-v` flag, *keyhole* prints indexes associated with each query.
 ```
 keyhole --loginfo /var/log/mongodb/mongod.log.2018-06-07T11-08-32.gz -v
 ```
+## Customer Regular Expression
+For those forward logs to syslogd, you can still parse the logs by including a regular expression.  Below is an example:
+
+```
+keyhole --loginfo syslog.4.log.gz \
+    --regex '^.*\[(\S+)\]:\s+\[\w+\] (\w+) (\S+) \S+: (.*) (\d+)ms$'
+```
+
+Note that your case may use a different regular expression.
 
 ## Sample outputs
 ```
