@@ -273,7 +273,7 @@ keyhole --file template.json --tx transactions.json \
 
 In the template file, you can define *indexes* and *transactions*.  Both single field and compound indexes are supported.  In addition, supported commands are
 
-- insert
+- insertOne
 - find
 - findOne
 - update
@@ -291,7 +291,7 @@ Below is as example.
 		"hostIp": 1
 	}],
 	"transactions": [{
-		"c": "insert"
+		"c": "insertOne"
 	}, {
 		"c": "find",
 		"filter": {
