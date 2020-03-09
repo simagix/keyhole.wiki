@@ -44,8 +44,8 @@ Usage: keyhole --loginfo "atlas://{ATLAS_AUTH}@{ATLAS_GROUP}/{CLUSTER_NAME}[?sta
 ```
 
 ```
-$ epxort ATLAS_GROUP="5b75e8da0bd66b7ea13217a1"
-$ epxort CLUSTER_NAME="keyhole"
+$ export ATLAS_GROUP="5b75e8da0bd66b7ea13217a1"
+$ export CLUSTER_NAME="keyhole"
 $ keyhole --loginfo "atlas://${ATLAS_AUTH}@${ATLAS_GROUP}/${CLUSTER_NAME}"
 => processing ./mongodb.log.keyhole-shard-00-00-jgtm2.mongodb.net.gz
 +---------+--------+------+--------+------+---------------------------------+--------------------------------------------------------------+
