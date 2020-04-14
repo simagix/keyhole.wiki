@@ -9,6 +9,7 @@
   - [Atlas Connection](https://github.com/simagix/keyhole/wiki/Connecting-to-Atlas-Using-DNS-Seedlist-Connection-Format)
   - [FTDC](https://github.com/simagix/keyhole/wiki/MongoDB-FTDC-and-Grafana-Integration)
   - [Atlas API](https://github.com/simagix/keyhole/wiki/Atlas-API)
+  - [WiredTiger Cache](https://github.com/simagix/keyhole/wiki/WiredTiger-Cache-Usage)
 - Performance
   - [Analytics](https://github.com/simagix/keyhole/wiki/Performance-Analytic)
   - [Performance Comparison](https://github.com/simagix/keyhole/wiki/Use-Case:-Performance-Comparison)
