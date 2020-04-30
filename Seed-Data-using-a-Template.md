@@ -9,7 +9,7 @@ keyhole -seed [--drop] [--total <num>] [--file <template>] <connection_string>
 
 ## Create a Template
 ```
-mongo --quiet mongodb://localhost/keyhole --eval 'db.favorites.findOne()' > /tmp/template.json
+keyhole -v --schema --collection favorites mongodb://localhost/keyhole > /tmp/template.json
 ```
 
 ## Seed Data
