@@ -5,7 +5,7 @@ Keyhole with `--info` flag collects cluster and storage information:
 - Replica set
 - Standalone
 
-With `-v`, it collects a lot more info and output to a JSON file.
+With `-v`, it collects a lot more info and output to a gzipped BSON file.
 
 ## Usages
 ```
