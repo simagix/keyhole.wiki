@@ -18,5 +18,7 @@ Everything worked mostly during the day except for a short period of time.  Duri
 ## New York, New York
 Many people rush to New York to melt away little town blues and so the city can use a little bit of breathing room.  Similarly, hosting an excessive number of collections and indexes in a MongoDB cluster creates additional overheads in WiredTiger.  We often see this in multi tenant implementations.  The large number of tables maintained to support collections and indexes in the WiredTiger results in the high number of WiredTiger data handles, which cause extremely long checkpoints and block all the running operations.
 
+[Example](https://snapshot.raintank.io/dashboard/snapshot/dfUxeGrMtoxRYx3tLAzCLfTAqXZTEOHd)
+
 ## Angel Has Fallen
 Almost all metrics reveal that resources were all under stress.  The number of queued operations was high and the cluster was restlessly catching up.  You might simply peg out all resources from many charts showing high flying plateau lines.  If there is no room for tuning, consider scaling up resources or sharding.
