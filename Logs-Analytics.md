@@ -1,4 +1,4 @@
-# MongoDB Logs Analytics
+# Logs Analytics
 
 *Keyhole* can identify slow operations and queries with collections scans by analyzing a log file, either plain or gzip compressed.  Run *keyhole* command with a `--loginfo` flag and it will display average execution time by query patterns and sorted by execution in descending order.  
 
