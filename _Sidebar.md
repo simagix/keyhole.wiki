@@ -3,7 +3,7 @@
   - [Cluster Info](https://github.com/simagix/keyhole/wiki/MongoDB-Cluster-Info)
   - [Mongo Indexes](https://github.com/simagix/keyhole/wiki/List-All-Indexes-with-Usages)
   - [Indexes Scores](https://github.com/simagix/keyhole/wiki/Indexes-Scores-and-Explain)
-  - [Mongo Log Analytics](https://github.com/simagix/keyhole/wiki/Mongo-Logs-Analytics)
+  - [Log Analytics](https://github.com/simagix/keyhole/wiki/Logs-Analytics)
   - [Seed Data](https://github.com/simagix/keyhole/wiki/Seed-Data-using-a-Template)
   - [Atlas Cluster](https://github.com/simagix/keyhole/wiki/Atlas-Info-and-loginfo)
   - [Atlas Connection](https://github.com/simagix/keyhole/wiki/Connecting-to-Atlas-Using-DNS-Seedlist-Connection-Format)
