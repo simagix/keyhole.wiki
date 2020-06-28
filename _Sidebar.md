@@ -1,6 +1,6 @@
 - [Home](https://github.com/simagix/keyhole/wiki)
 - Usages
-  - [Mongo Cluster Info](https://github.com/simagix/keyhole/wiki/Mongo-Cluster-Info)
+  - [Cluster Info](https://github.com/simagix/keyhole/wiki/MongoDB-Cluster-Info)
   - [Mongo Indexes](https://github.com/simagix/keyhole/wiki/List-All-Indexes-with-Usages)
   - [Indexes Scores](https://github.com/simagix/keyhole/wiki/Indexes-Scores-and-Explain)
   - [Mongo Log Analytics](https://github.com/simagix/keyhole/wiki/Mongo-Logs-Analytics)
