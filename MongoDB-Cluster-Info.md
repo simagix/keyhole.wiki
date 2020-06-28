@@ -1,15 +1,21 @@
-# Cluster Info
+# Cluster Info and Sanity Check
+
 Keyhole with `--info` flag collects cluster and storage information:
 
 - Sharded cluster
 - Replica set
 - Standalone
 
-With `-v`, it collects a lot more info and output to a gzipped BSON file.
-
 ## Usages
+
 ```
-keyhole --info [-v] <connection_string>
+keyhole --info [-v] [--redact] <connection_string>
+```
+
+## Sanity Check
+
+```
+keyhole --info mongodb://...
 ```
 
 **The command also displays total data and indexes sizes to help determine physical memory requirement from indexes and working set data size.**  Here is an example from a MongoDB Atlas cluster.
@@ -73,4 +79,12 @@ keyhole --info [-v] <connection_string>
     "totalIndexSize (MB)": 0
   }
 }
+```
+
+## Cluster Information Collection
+
+With `-v`, it collects a lot more info and output to a gzipped BSON file.  You can use [Maobi](https://hub.docker.com/repository/docker/simagix/maobi) to generate a report.  To avoid leaking PII and PHI information, you can redact the sample document collected by *Keyhole*.  For example:
+
+```
+keyhole --info --redact -v mongodb://...
 ```
