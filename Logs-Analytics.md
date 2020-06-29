@@ -4,7 +4,7 @@
 
 ## Usage
 ```
-keyhole --loginfo [--collscan] [-v] [--regex {regular expression}] logfile[.gz] [more log files]
+keyhole --loginfo [--collscan] [-v] [--regex {regular expression}] [-redact] logfile[.gz] [more log files]
 ```
 
 ## Examples
