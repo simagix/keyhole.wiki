@@ -9,7 +9,7 @@ Keyhole with `--info` flag collects cluster and storage information:
 ## Usages
 
 ```
-keyhole --info [-v] [--redact] <connection_string>
+keyhole --info [-v|-vv] [--redact] <connection_string>
 ```
 
 ## Sanity Check
@@ -83,8 +83,24 @@ keyhole --info mongodb://...
 
 ## Cluster Information Collection
 
-With `-v`, it collects a lot more info and output to a gzipped BSON file.  You can use [Maobi](https://hub.docker.com/repository/docker/simagix/maobi) to generate a report.  To avoid leaking PII and PHI information, you can redact the sample document collected by *Keyhole*.  For example:
+With `-v`, it collects a lot more info and output to a gzipped BSON file.  You can use [Maobi](https://hub.docker.com/repository/docker/simagix/maobi) to generate a report. For example:
 
 ```
-keyhole -v --info --redact -v mongodb://...
+keyhole -v --info mongodb://...
+```
+
+## Shard Distribution
+
+For a sharded cluster, with `-vv`, Keyhole collects chunks information to create Shard Distribution information.  Note that, with thousands of chunks, collecting chunk sizes is a time consuming process and thus it's turned off by default for with `-v` flag.  A command example is as follows:
+
+```
+keyhole -vv --info mongodb://...
+```
+
+## Redaction
+
+To avoid leaking PII and PHI information, you can redact the sample document collected by *Keyhole*.  For example:
+
+```
+keyhole -v --info -redact mongodb://...
 ```
