@@ -91,10 +91,16 @@ keyhole -v --info mongodb://...
 
 ## Shard Distribution
 
-For a sharded cluster, with `-vv`, Keyhole collects chunks information to create Shard Distribution information.  Note that, with thousands of chunks, collecting chunk sizes is a time consuming process and thus it's turned off by default for with `-v` flag.  A command example is as follows:
+For a sharded cluster, with `-vv`, Keyhole collects chunks information to create Shard Distribution information.  Note that, with thousands of chunks, collecting chunk sizes is a time consuming process and thus it's turned off by default when with `-v` flag.  A command example is as follows:
 
 ```
 keyhole -vv --info mongodb://...
+```
+
+Alternatively, you can use the `--allinfo` to replace `-vv --info`.  They both collect chunks details for sharded clusters.
+
+```
+keyhole --allinfo mongodb://...
 ```
 
 ## Redaction
