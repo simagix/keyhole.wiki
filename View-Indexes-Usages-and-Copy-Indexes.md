@@ -35,7 +35,7 @@ x { a: 1, c: 1 }
 	host: maobi-shard-01-00-jgtm2.mongodb.net:27017, ops: 1, since: 2019-05-06 13:40:47.214 +0000 UTC
 	host: maobi-shard-00-00-jgtm2.mongodb.net:27017, ops: 1, since: 2019-05-06 13:46:37.18 +0000 UTC
 
-Encoded indexes info is written to maobi-shard-00-00-jgtm2.mongodb.net-index.enc
+Encoded indexes info is written to maobi-shard-00-00-jgtm2.mongodb.net-index.bson.gz
 ```
 
 Indexes to be reviewed, due to no usage, are in <span style="color:Blue">blue</span> with a lead '?'.  Duplicated indexes, which can be removed, are in <span style="color:Red">red</span> with a lead 'x'.  Indexes also used as shard keys are with leading '*'.
@@ -43,8 +43,8 @@ Indexes to be reviewed, due to no usage, are in <span style="color:Blue">blue</s
 
 ## Duplicate Indexes to Another MongoDB Cluster
 
-The command with `--index` parameter outputs a file with a `-index.enc` suffix.  Use the file and another cluster MongoDB connection string to duplicate indexes to the receiving cluster.  For example:
+The command with `--index` parameter outputs a file with a `-index.bson.gz` suffix.  Use the file and another cluster MongoDB connection string to duplicate indexes to the receiving cluster.  For example:
 
 ```
-keyhole --createIndex maobi-shard-00-00-jgtm2.mongodb.net-index.enc "mongodb+srv://user:secret@keyhole-jgtm2.mongodb.net/"
+keyhole --createIndex maobi-shard-00-00-jgtm2.mongodb.net-index.bson.gz "mongodb+srv://user:secret@keyhole-jgtm2.mongodb.net/"
 ```
