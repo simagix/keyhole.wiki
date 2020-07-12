@@ -91,9 +91,9 @@ Ops slower than 1 minute:
 |...index: { device.deviceId: 1 }                                                                                                          |
 +---------+--------+------+--------+------+---------------------------------+--------------------------------------------------------------+
 
-Encoded output written to mongod-log.enc
+Log info written to mongod-log.bson.gz
 ```
 
 ## Report Generating
 
-Drag the output file, `mongod-log.enc`, to [Maobi](https://hub.docker.com/repository/docker/simagix/maobi) to create an HTML report.
+Drag the output file, `mongod-log.bson.gz`, to [Maobi](https://hub.docker.com/repository/docker/simagix/maobi) to create an HTML report.
