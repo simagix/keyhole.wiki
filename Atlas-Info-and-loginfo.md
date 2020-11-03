@@ -32,7 +32,7 @@ $ keyhole --info "atlas://${ATLAS_AUTH}"
       - cluster0-shard-00-02-grbtr.mongodb.net (REPLICA_PRIMARY)
 
 
-Usage: keyhole --loginfo atlas://{user_name}:{api_key}@{group_id}/{cluster_name}"
+Usage: keyhole --loginfo atlas://{public_key}:{private_key}@{group_id}/{cluster_name}"
 ```
 
 ## Analyze Atlas Clusters Logs
