@@ -4,6 +4,7 @@
   - [Atlas Connection](https://github.com/simagix/keyhole/wiki/Connecting-to-Atlas-Using-DNS-Seedlist-Connection-Format)
   - [Atlas Cluster](https://github.com/simagix/keyhole/wiki/Atlas-Info-and-loginfo)
   - [Cluster Info](https://github.com/simagix/keyhole/wiki/MongoDB-Cluster-Info)
+  - [Clusters Comparison](https://github.com/simagix/keyhole/wiki/Clusters-Comparison)
   - [FTDC](https://github.com/simagix/keyhole/wiki/MongoDB-FTDC-and-Grafana-Integration)
   - [Indexes Scores](https://github.com/simagix/keyhole/wiki/Indexes-Scores-and-Explain)
   - [Indexes Usage](https://github.com/simagix/keyhole/wiki/View-Indexes-Usages-and-Copy-Indexes)
