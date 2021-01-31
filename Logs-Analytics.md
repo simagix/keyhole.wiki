@@ -35,63 +35,26 @@ Note that your case may use a different regular expression.
 ## Sample outputs
 
 ```
-Ops slower than 1 minute:
++----------+--------+------+--------+------+---------------------------------+--------------------------------------------------------------+
+| Command  |COLLSCAN|avg ms| max ms | Count| Namespace                       | Query Pattern                                                |
+|----------+--------+------+--------+------+---------------------------------+--------------------------------------------------------------|
+|insert                 862     1063      9 keyhole.favorites                 N/A                                                           |
+|insert                 157      157      1 keyhole.robots                    N/A                                                           |
+|insert                 115      115      1 keyhole.numbers                   N/A                                                           |
+|update                 115      115      1 keyhole.employees                 {"_id":1}                                                     |
+|...index:  IDHACK                                                                                                                          |
+|insert                 107      107      1 keyhole.models                    N/A                                                           |
+|insert                  30     1883   6873 keyhole.__examples                N/A                                                           |
+|find                     3        3      3 keyhole.cars                      {"color":/.../}                                               |
+|...index:  { color: 1 }                                                                                                                    |
+|find                     1        1      3 keyhole.cars                      {"color":/.../i}                                              |
+|...index:  { color: 1 }                                                                                                                    |
+|find       COLLSCAN      1       47     50 keyhole.dealers                   {}                                                            |
++----------+--------+------+--------+------+---------------------------------+--------------------------------------------------------------+
 
-+---------+--------+------+--------+------+---------------------------------+--------------------------------------------------------------+
-| Command |COLLSCAN|avg ms| max ms | Count| Namespace                       | Query Pattern                                                |
-|---------+--------+------+--------+------+---------------------------------+--------------------------------------------------------------|
-|count     COLLSCAN   2.2m   134277      1 taterstore.user                   {$or: [ {createdDate: {$gte:1, $lt:1}}, {deletedDate:         |
-|                                                                             {$gte:1, $lt:1}} ]}                                          |
-|                                                                             {$gte:1, $lt:1}} ]}                                          |
-|remove               1.1m    64897      1 taterstore.taterCache             {created: {$lte:1}}                                           |
-|...index: { created: 1 }                                                                                                                  |
-|find                 9.6s    12574     19 taterstore.user                   {$and: [ {spamazon.expirationDate: {$lte:1}},                 |
-|                                                                            {spamazon.statusNextCheck: {$exists:1}},                      |
-|                                                                            {spamazon.statusNextCheck: {$exists:1}},                      |
-|                                                                            , {spamazon.statusNextCheck: {$lte:1}},                       |
-|                                                                            , {spamazon.statusNextCheck: {$lte:1}},                       |
-|                                                                             {spamazon.cancelled:1} ]}                                    |
-|                                                                             {spamazon.cancelled:1} ]}                                    |
-|...index: { spamazon.expirationDate: 1, spamazon.statusNextCheck: 1 }                                                                     |
-|getMore              1.3s     1806     19 taterstore.user                   {$and: [ {hamdroid.statusNextCheck: {$exists:1}},             |
-|                                                                            {hamdroid.statusNextCheck: {$lte:1}}, {hamdroid.status:       |
-|                                                                            {hamdroid.statusNextCheck: {$lte:1}}, {hamdroid.status:       |
-|                                                                            : {$in: [... ]}} ]}                                           |
-|                                                                            : {$in: [... ]}} ]}                                           |
-|...index: { hamdroid.status: 1 }                                                                                                          |
-|remove                918     7936    289 taterstore.recentlyWatched        {tveUserId:1}                                                 |
-|...index: { tveUserId: 1, titleId: 1 }                                                                                                    |
-|remove                680      680      1 taterstore.activatingDevice       {device.deviceId:1}                                           |
-|...index: { device.deviceId: 1 }                                                                                                          |
-|getMore               629      906     20 taterstore.user                   {$and: [ {spamazon.expirationDate: {$gt:1}},                  |
-|                                                                            {spamazon.statusNextCheck: {$exists:1}},                      |
-|                                                                            {spamazon.statusNextCheck: {$exists:1}},                      |
-|                                                                            , {spamazon.statusNextCheck: {$lt:1}} ]}                      |
-|                                                                            , {spamazon.statusNextCheck: {$lt:1}} ]}                      |
-|...index: { spamazon.expirationDate: 1, spamazon.statusNextCheck: 1 }                                                                     |
-|find                  554      981      2 taterstore.seriesSubscription     {userId:1, seriesId:1}                                        |
-|...index: { userId: 1, seriesId: 1 }                                                                                                      |
-|remove                441     7631   2119 taterstore.recentlyWatched        {tveUserId:1, titleId: {$in: [... ]}}                         |
-|...index: { tveUserId: 1, titleId: 1 }                                                                                                    |
-|find                  401      401      1 taterstore.user                   {deleted:1, userProfile.firstnameLower:1,                     |
-|                                                                             userProfile.lastnameLower:1}                                 |
-|                                                                             userProfile.lastnameLower:1}                                 |
-|...index: { userProfile.lastnameLower: 1, userProfile.firstnameLower: 1 }                                                                 |
-|find                  398      480      2 taterstore.taterCache             {start: {$lt:1}, end: {$gt:1}, type:1, displayType:1,         |
-|                                                                             platform:1, feedVersion:1}, sort: {created:1}                |
-|                                                                             platform:1, feedVersion:1}, sort: {created:1}                |
-|...index: { platform: 1, start: 1, end: 1 }                                                                                               |
-|find                  388     2058     47 t*erstore.subscriptionTransaction {tveUserId:1}, sort: {date:1}                                 |
-|...index: { tveUserId: 1 }                                                                                                                |
-|find                  336     1841     43 taterstore.user                   {householdId:1, deleted: {$ne:1}}                             |
-|...index: { householdId: 1, deleted: 1 }                                                                                                  |
-|find                  322      322      1 taterstore.featuredEntries        {}, sort: {position:1}                                        |
-|...index: { position: -1 }                                                                                                                |
-|find                  303      504      7 taterstore.activatingDevice       {device.deviceId:1}, sort: {created:1}                        |
-|...index: { device.deviceId: 1 }                                                                                                          |
-+---------+--------+------+--------+------+---------------------------------+--------------------------------------------------------------+
-
-Log info written to mongod-log.bson.gz
+top 10 of 35 lines displayed; see HTML report for details.
+bson log info written to ./out/mongod.json-log.bson.gz
+TSV log info written to ./out/mongod.json.tsv
 ```
 
 ## Report Generating
