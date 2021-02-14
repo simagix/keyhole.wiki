@@ -14,7 +14,7 @@ keyhole --allinfo [--redact] <connection_string>
 
 ## Cluster Information Collection
 
-With `--allinfo`, it collects cluster stats and output to a gzipped BSON file.  You can use [Maobi](https://hub.docker.com/repository/docker/simagix/maobi) to generate a report. For example:
+With `--allinfo`, it collects cluster stats and output to a gzipped BSON file.  You can use [Maobi](https://www.simagix.com/2021/02/maobi-reports-generator-for-keyhole.html) to generate a report. For example:
 
 ```bash
 keyhole --allinfo mongodb://...
