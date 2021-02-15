@@ -10,7 +10,7 @@
   - [Indexes Usage](https://github.com/simagix/keyhole/wiki/View-Indexes-Usages-and-Copy-Indexes)
   - [Log Analytics](https://github.com/simagix/keyhole/wiki/Logs-Analytics)
   - [Seed Data](https://github.com/simagix/keyhole/wiki/Seed-Data-using-a-Template)
-  - [WiredTiger Cache](https://github.com/simagix/keyhole/wiki/WiredTiger-Cache-Usage)
+  - [WiredTiger Cache](https://www.simagix.com/2021/02/peek-into-wiredtiger-cache.html)
 - Performance
   - [Analytics](https://github.com/simagix/keyhole/wiki/Performance-Analytic)
   - [Bottleneck Patterns](https://github.com/simagix/keyhole/wiki/Bottleneck-Patterns)
