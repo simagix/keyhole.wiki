@@ -5,6 +5,9 @@ Check out the blogs:
 - [Peek at your MongoDB Clusters like a Pro with Keyhole: Part 1](https://www.mongodb.com/blog/post/peek-at-your-mongodb-clusters-like-a-pro-with-keyhole-part-1)
 - [Peek at your MongoDB Clusters like a Pro with Keyhole: Part 2](https://www.mongodb.com/blog/post/peek-at-your-mongodb-clusters-like-a-pro-with-keyhole-part-2)
 - [Peek at your MongoDB Clusters like a Pro with Keyhole: Part 3](https://www.mongodb.com/blog/post/peek-your-clusters-like-pro-with-keyhole-part-3)
+
+More blogs are available at [Survey Your Mongo Land](https://www.simagix.com/2021/02/survey-your-mongo-land.html).
+
 ## Getting Started
 Keyhole uses a MongoDB connection string to connect to a cluster.  For a standalone server, you typically have a connection string as follows.
 
