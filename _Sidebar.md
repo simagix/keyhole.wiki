@@ -7,7 +7,7 @@
   - [Clusters Comparison](https://github.com/simagix/keyhole/wiki/Clusters-Comparison)
   - [FTDC](https://github.com/simagix/keyhole/wiki/MongoDB-FTDC-and-Grafana-Integration)
   - [Indexes Scores](https://github.com/simagix/keyhole/wiki/Indexes-Scores-and-Explain)
-  - [Indexes Usage](https://github.com/simagix/keyhole/wiki/View-Indexes-Usages-and-Copy-Indexes)
+  - [Indexes Usage](https://www.simagix.com/2021/02/index-responsibly.html)
   - [Log Analytics](https://www.simagix.com/2021/02/feel-pulse-of-mongo.html)
   - [Seed Data](https://github.com/simagix/keyhole/wiki/Seed-Data-using-a-Template)
   - [WiredTiger Cache](https://www.simagix.com/2021/02/peek-into-wiredtiger-cache.html)
