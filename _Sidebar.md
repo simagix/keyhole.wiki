@@ -1,7 +1,6 @@
 - [Home](https://github.com/simagix/keyhole/wiki)
 - Usages
   - [Atlas API](https://github.com/simagix/keyhole/wiki/Atlas-API)
-  - [Atlas Connection](https://github.com/simagix/keyhole/wiki/Connecting-to-Atlas-Using-DNS-Seedlist-Connection-Format)
   - [Atlas Cluster](https://github.com/simagix/keyhole/wiki/Atlas-Info-and-loginfo)
   - [Cluster Info](https://www.simagix.com/2021/02/survey-your-mongo-land.html)
   - [Clusters Comparison](https://github.com/simagix/keyhole/wiki/Clusters-Comparison)
