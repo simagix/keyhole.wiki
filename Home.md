@@ -28,11 +28,11 @@ keyhole --info "mongodb://user:password@host1,host2,host3/?replicaSet=replset&au
 ```
 
 ### TLS/SSL Support
-If inflight encryption is required by your cluster, include `--sslPEMKeyFile` and `--sslCAFile` in the command.  For example,
+If inflight encryption is required by your cluster, include `tlsCAFile` and `tlsCertificateKeyFile` in the connection string.  For example,
 
 ```
-keyhole --info --sslCAFile /etc/ssl/certs/ca.pem --sslPEMKeyFile /etc/ssl/certs/client.pem \
-   "mongodb://user:password@localhost:27017/?authSource=admin"
+keyhole --info \
+   "mongodb://user:password@localhost/?authSource=admin&tlsCAFile=/etc/ssl/certs/ca.pem&tlsCertificateKeyFile=/etc/ssl/certs/client.pem"
 ```
 
 In the following sections, I will cover use cases of how Keyhole is used for performance analytic.
